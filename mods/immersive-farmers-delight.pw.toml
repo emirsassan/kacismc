@@ -1,0 +1,16 @@
+name = "Immersive Farmer's Delight"
+filename = "immersive-farmers-delight-0.3.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f324cf0e2e8ca974084187815e7b0b1adbabad6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10172459
+project-id = 1864097
+
+[option]
+optional = true

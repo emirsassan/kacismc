@@ -1,0 +1,17 @@
+#TaCZ Spray Paint: your own settings, for this game only. They change nothing on a server
+#and nothing other players see.
+[shaders]
+	#Glass on painted guns, while a shader pack is on: true draws it see-through, as
+	#without one; false draws it as solid paint. If the glass on a gun shows as a hole, comes out
+	#black, or flickers with your shader pack, set this to false. Without a shader pack it does nothing.
+	see_through_glass = true
+
+[displays]
+	#Painted guns on TaCZ's gun pegboards and display cases: how many of the nearest are
+	#drawn with their paint. One drawn with its paint costs the game more than a plain one, so the rest
+	#are drawn plain. Lower it if a wall of painted guns makes the game stutter, or raise it on a fast
+	#computer; 0 draws them all plain.
+	#Guns in item frames and in hands are not counted.
+	# Default: 32
+	# Range: 0 ~ 4096
+	painted_display_guns = 32

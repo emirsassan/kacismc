@@ -1,0 +1,13 @@
+name = "French Delight (farmer's delight)"
+filename = "french_delight_update_1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5ae0411c5c457accf3147db21a7685c67b278dc1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9952567
+project-id = 1537677

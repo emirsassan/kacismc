@@ -1,0 +1,13 @@
+name = "Exception API Extension"
+filename = "exception_api_extension-1.1.0-1.21.1_neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e71a6f1e901a66945f2c010e35b0e87895e689a2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9262489
+project-id = 1674203

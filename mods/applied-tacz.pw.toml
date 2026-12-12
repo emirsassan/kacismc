@@ -1,0 +1,13 @@
+name = "Applied TaCZ"
+filename = "AppliedTaCZ-1.21.1-19.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "041a2a77e4a15f9255b205f9bd01695078b71484"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9606124
+project-id = 1511859

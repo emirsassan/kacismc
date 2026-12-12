@@ -1,0 +1,13 @@
+name = "BuildCraft Community Edition"
+filename = "BuildCraft-Community-Edition-8.0.34-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aebc655f534e7fde16f9d9fbf8a363f66ecf1199"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10168119
+project-id = 1592400

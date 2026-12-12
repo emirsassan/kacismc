@@ -1,0 +1,13 @@
+name = "TaCZ Spray Paint"
+filename = "taczspray-neoforge-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0ed7ffd87e61237142adb6ef33ae1b6cd1506fe3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10221345
+project-id = 1834498

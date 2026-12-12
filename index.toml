@@ -1,2 +1,527 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "config/Veinminer/blocks.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/Veinminer/groups.json"
+hash = "7d747bf72a1d968e36047d83bc48f8cb67332c23fb08c05af38837ca8a43e66c"
+
+[[files]]
+file = "config/Veinminer/metrics-server.json"
+hash = "53e7ad38248ec814c4bddaf28dac4f762ec2a2eb9a6ec761ab4c16b87efd06de"
+
+[[files]]
+file = "config/Veinminer/settings.json"
+hash = "b4114330a83f89da546992389701bf727cc5b90a4d6f94ed8a72709674fcc306"
+
+[[files]]
+file = "config/Veinminer/update/veinminer-client-neoforge-2.14.1+1.21.1.jar"
+hash = "e14656cf327227062221a9c0f23038aac75121319fcac16ea0413d6076588ffc"
+
+[[files]]
+file = "config/Veinminer/update/veinminer-neoforge-2.14.1+1.21.1.jar"
+hash = "0a495dc564b0d3408be3cc8f34c0a47c30f8fe2627c4115a09fa23787f0464e6"
+
+[[files]]
+file = "config/ae2-client.toml"
+hash = "8a2b57f6c35343b505c3601a8e06d01759f9ea803ce17a833bf1a338e50b1f41"
+
+[[files]]
+file = "config/ae2-common.toml"
+hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
+
+[[files]]
+file = "config/ae2wtlib-client.toml"
+hash = "66eb72801ef7bf95faa4c21af620621c8127b4276f4e5d3901926e615abd2ffd"
+
+[[files]]
+file = "config/ae2wtlib.toml"
+hash = "8405fa1f1820cf98d772dad0a86e67a8d57d40c51a496af5356bed91899d6e9b"
+
+[[files]]
+file = "config/appliedtacz-client.toml"
+hash = "4d4f8088e24181f3478267f8ccbae7b2d8ab652956bd265ba36ef370c2a459eb"
+
+[[files]]
+file = "config/appliedtacz-server.toml"
+hash = "1ab9d710750b9a8dc7694ffd55061f0ab6862ea7e71c5489c1d0d46c486878f4"
+
+[[files]]
+file = "config/buildcraft-update-checker.json"
+hash = "6baca0d8ec9bf919bb854dee70b9ce5cd1542ed9e744152ed8f0dceae6da6fc1"
+
+[[files]]
+file = "config/buildcraft/bcce-machine-balance.ini"
+hash = "e2709f3a0969895a1dc510c4de51c5cdb38e00cdb7132131aece38aa64e9a52e"
+
+[[files]]
+file = "config/buildcraft/bcce-robotics-balance.ini"
+hash = "eddab2e65f60f9baa34bc95f620fb12966b642c87ecc6986e36a67a735eab581"
+
+[[files]]
+file = "config/buildcraft/blacklist_blocks_simple_inventories.json"
+hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+
+[[files]]
+file = "config/buildcraft/client.properties"
+hash = "5474af098ab7ab78086b5ff29efdea676db241f9ec85e1b1279d4854094dccd5"
+
+[[files]]
+file = "config/buildcraft/custom_blocks_simple_inventories.json"
+hash = "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+
+[[files]]
+file = "config/buildcraft/server-defaults.properties"
+hash = "25c616ef5aa6adb6d6f35769381129a630e012c6e8243ffaf28df9cf1a79ad53"
+
+[[files]]
+file = "config/corpse-server.toml"
+hash = "806dc2002f95b1bcd16dec843051abc513576a1986ea1931d8c2cc82aef201c7"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+
+[[files]]
+file = "config/createappliedkinetics-common.toml"
+hash = "d882071d21396a6dcb631d759aa5f867272df37785306c706805371e2b400652"
+
+[[files]]
+file = "config/displaydelight-common.toml"
+hash = "58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c"
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a"
+
+[[files]]
+file = "config/fml.toml"
+hash = "1ac1fd9694773ef1ec8af42c9cc8a908a1b618fa6fb6031c27305383e97f70c7"
+
+[[files]]
+file = "config/guideme.toml"
+hash = "e4f58ced20ccf200592141f4afcad54a0d33faa6b672a90e58781c1a8183a036"
+
+[[files]]
+file = "config/handson_delight.properties"
+hash = "f28391f5d961b8db02d8c0e26458212f4d1e981985f175dd558f8c363ea2bdb4"
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "e14db8fc4fb6dace183b2c313704e4174c5d7ec4efd697a00701f378a442e8d5"
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "9c6c1c0e70a84a9f59399679f6ff5bc77cc1c39571d0a5453d2afa7d29fbcf51"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "a7604a36fb6fc1883a51fe72d5636155357f5756376381cc9af782b35a91e750"
+
+[[files]]
+file = "config/jei/server/world/default/jei-server.ini"
+hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
+
+[[files]]
+file = "config/jei/world/local/New World/lookupHistory.json"
+hash = "0b7bb13e47b5762ce6249c69ce48b7198543b37346c0c0ced8dec0a755916597"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+
+[[files]]
+file = "config/pipez-server.toml"
+hash = "fe61ea4556fc99cf1848c3b7668a8584e6802c7034b9f16c5ead553c9ae14757"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+
+[[files]]
+file = "config/rice_delight-common.toml"
+hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
+
+[[files]]
+file = "config/simplebedrockmodel-client.toml"
+hash = "c70883fb0c920dac43a7ba14702b39471209930b4359fb2c65a9705855da645d"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "0673a4517a7a522fea31c6a915285aa173573cea772d316a62ffb87f0bbb3b11"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+
+[[files]]
+file = "config/someassemblyrequired-client.toml"
+hash = "82f5c37e7b989117db5f31fd5159fde1dd31365e77f44b68c4ea55645134881b"
+
+[[files]]
+file = "config/someassemblyrequired-server.toml"
+hash = "47f098a882e820806feca672fbe6e90ae65bd9b34440d8d723af121c7a3129f6"
+
+[[files]]
+file = "config/tacz-client.toml"
+hash = "543a2f48aed6db9f9b9f0d9f3273b4c2ce1c83913c8fd8ff0c5033ecbcdedb5a"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "83b04752a2dbca75dea7f435cc698be2fe9c8bef6129d7f98ea523de1fcf487a"
+
+[[files]]
+file = "config/tacz-pre.toml"
+hash = "b127fc761c8e000a8f1aceaa19d28c644e64ed00137bdcd2d48a372540cc7bdc"
+
+[[files]]
+file = "config/tacz-server.toml"
+hash = "d5ea01de82019aac8a8b9fd83c63c62e3415969b0f893cd6b564cd506ee19bbf"
+
+[[files]]
+file = "config/taczspray/client.toml"
+hash = "c828425aad660c15958417f05b36a7182982de176a1a8e9d6b3eec2c7fb35eef"
+
+[[files]]
+file = "config/taczspray/examples/finishes/example_copper/finish.json"
+hash = "d1db08474553c155bf5ce1283f255058d215ee9422478a01a064a7c5c1e9085b"
+
+[[files]]
+file = "config/taczspray/examples/finishes/example_copper/pattern.png"
+hash = "a841dadaaf9d42ba472fa2636783cc69e1b86c0c98eb2d30ba5caee0ad295a0d"
+
+[[files]]
+file = "config/taczspray/examples/finishes/example_stripes/finish.json"
+hash = "9d48fc14cf9a0dca7c505996b115caaaffcb508e91f74de8b398f00a8fff98ca"
+
+[[files]]
+file = "config/taczspray/examples/finishes/example_stripes/pattern.png"
+hash = "2f66e7a178030ef43ad0588d7c25c7b5f91de34d4c98a875ab79cb8c730d9b48"
+
+[[files]]
+file = "config/taczspray/examples/making-finishes.md"
+hash = "f724a4efda536f555edbdd93c05b1ff99ece33e111c2ddf23ae4ccc94c55b1d8"
+
+[[files]]
+file = "config/taczspray/examples/making-finishes.zh_cn.md"
+hash = "7d34ed6c81e4a19f6a3c0a3450b4ce67cfb497591a28c4635e2b8e054cc7bcb3"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-cartridge.png"
+hash = "49fdd8d41a54d8094121a07fe3d1fcaf8ef1de8febec0f9f40f78db57bcca3d9"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-fill.png"
+hash = "4ba1474aa8b6f39e75586d3e43fd97942b704e22451ed037c691ea884f53175e"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-load-images.png"
+hash = "0500c332ea11beb377c486b099a63dcb25d7d58d5aeb813331ac12a65101a045"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-paint.png"
+hash = "4ddea06791c908afa3e6510542e388177a8a87892da8ad6118add6ea2fef8f51"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-parts.png"
+hash = "cc428cc9ca021e17e9a08615297e8e7a0bc86ce96aacb697c7369e0574a9c409"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-position.png"
+hash = "fe13ad33fe4f324dc041858cc4d1c1f2b94fc8e696317d00c64dc46e3ef49cdb"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-resize.png"
+hash = "6eaba62a4ef90b07b312faee91397dc716020162d0a7fd470c7e728fe5c49885"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/blockbench-wear.png"
+hash = "1f08226e5f08405769e048f25118cd1e520ea3e781c852d3e915a15a2d5c7cf9"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/first-paint.png"
+hash = "ba36855d6afa443e3d4435bfbdf7275783f9af17196317c0bf1c23140f2b2b17"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/glass-item.png"
+hash = "783024261d2eb92ffcac051d43b6c8de36c8293270c5d69ec7ab37c2fe80a7ee"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/others-see.png"
+hash = "f27860ecfc4ea69a4efb25aa2ebc22bf57c85fb7250f408b878e5aa17ae72868"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/tilt.png"
+hash = "19c9fe04450d251389ff50efa08a2bbed0ec2063c704442ccc56cee5be81fc9d"
+
+[[files]]
+file = "config/taczspray/examples/media/guide/wear-marks.png"
+hash = "80febf6d3211159e0df8afe8404ea8124e92a7e8dea552e42eb1ba80de00d667"
+
+[[files]]
+file = "config/taczspray/examples/series/metal.json"
+hash = "c27ee4e7374de10eb3af376ab2cdc1d32751b9d0704593b808a5c5ba4c777bd1"
+
+[[files]]
+file = "config/taczspray/examples/server-owners.md"
+hash = "fa00f05d3e6f6f4d90149e6f930990f83037d54999275ba75c72dd9550d3a3ec"
+
+[[files]]
+file = "config/taczspray/examples/server-owners.zh_cn.md"
+hash = "a331879c1cee89893bc4d0bcc81a80995b491e5f6914986b6e67f944fa7643bc"
+
+[[files]]
+file = "config/taczspray/settings.toml"
+hash = "b3e3f5ea53cb59299314647fdb89eea103c6458feb374c924b09f46408598aea"
+
+[[files]]
+file = "config/terralith.json"
+hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
+
+[[files]]
+file = "config/travelersbackpack-client.toml"
+hash = "6bb37450357866f3efdd0735923f3f4f7742d403092ff917213388e0f9a599aa"
+
+[[files]]
+file = "config/travelersbackpack-common.toml"
+hash = "37ce5a56214bb9ca267ea3a4bdeee69da309afbbd6f74866efdd6e987a709ce3"
+
+[[files]]
+file = "config/travelersbackpack-server.toml"
+hash = "2806b0e9d3788e9a07115517a957ad0d06ba238b24118c422c99b2857b9e9b99"
+
+[[files]]
+file = "config/vivecraft-client-config.json"
+hash = "2a769907f68ab42020433addcf8f8f2486e4355f6e44a6a2007deab41584984f"
+
+[[files]]
+file = "config/vivecraft-server-config.toml"
+hash = "9a1ef8fbf0f42b704ede391db5a998294d1f51370a6eac9ae3aa0e6351775898"
+
+[[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "ace3ea37a1f0ad1b2612296234a5187723ec0b9910331f5968e4232882901293"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2.pw.toml"
+hash = "7ef227b056ff62f602db935025c9bf106b22bf1d4b77568d956b71c810c24c23"
+metafile = true
+
+[[files]]
+file = "mods/applied-tacz.pw.toml"
+hash = "8e8560eed896c7427251e5bcf3118f1d80b83b4f980d0179894c9ff1d5bbbc34"
+metafile = true
+
+[[files]]
+file = "mods/buildcraft-community-edition.pw.toml"
+hash = "09c2156e0a4a32ee797a5a4fb1b9aa672d9b7cc60a21b5108781ef9d4322db14"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
+metafile = true
+
+[[files]]
+file = "mods/create-applied-kinetics.pw.toml"
+hash = "c3a5221fbae821e13325a92d9863f56cbfc00d20b09a0a34353b67a9fa7f8cb7"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
+metafile = true
+
+[[files]]
+file = "mods/diegesis.pw.toml"
+hash = "c8dd8bfb61de67ad63e7ea8ac597ef60cdb410d20856418a2db019528ed7a075"
+metafile = true
+
+[[files]]
+file = "mods/diorama.pw.toml"
+hash = "de13f717af0ed70287b2bae2aa86acc47d88b922c99e8e89654435857353c3b8"
+metafile = true
+
+[[files]]
+file = "mods/display-delight.pw.toml"
+hash = "4bf529c0b36ea0e8e01dc12e80f69a703948d28f7587460526ff0a1330f9e891"
+metafile = true
+
+[[files]]
+file = "mods/exception-api-extension.pw.toml"
+hash = "0136f4a3d37fd0c6cf87e1e67e1284d4ee08773efb18fba71bade4179bd8d77d"
+metafile = true
+
+[[files]]
+file = "mods/exception-tacz-enchant-extension.pw.toml"
+hash = "1537d39760b61054bb4b8447c27922b7e8c589c1b0e2ce535ee2094d11a62a1b"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
+file = "mods/farmers-sandwiches.pw.toml"
+hash = "11431baa8a1c9fb911e9d9b33a8d2daa041eade02e1101f8cd103c44a93229c8"
+metafile = true
+
+[[files]]
+file = "mods/french-delight.pw.toml"
+hash = "e59ad50b41267317281fcf03f5cf665c16a7f137d6dab0b462e62a0d38ddaf8e"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "62637d9fa6059eee6042ffe48185a94621d4f45e0c3e77397b4e19cbbcbc59fb"
+metafile = true
+
+[[files]]
+file = "mods/hands-on-delight.pw.toml"
+hash = "0bcdccde2cd3418a25c2a7ec21f29b6e26a4db3f4f1fe33ef3ea0c18dbf6a1b8"
+metafile = true
+
+[[files]]
+file = "mods/immersive-farmers-delight.pw.toml"
+hash = "5af371c97b873899cffccb9148ca08bec68f1852c37e94fadda353806f98decd"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
+metafile = true
+
+[[files]]
+file = "mods/kotlinlangforge.pw.toml"
+hash = "8578c03f3cb1d37a7fa604f96b7e0dda7807cb95d2652e352e46789a5e6f6eb3"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "ebcb911aebd407953a4929536cd74e3894dfd3acd4347c89b184780ec7a097c7"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "3c4fbbd6d5cfcb5ac1faaf56fc85ae79194f3c0155013afc39e4fed20a3812c1"
+metafile = true
+
+[[files]]
+file = "mods/rice-delight.pw.toml"
+hash = "646053257d218e66a1d869c358e60f89f090e73e73f7b8d4dc99efa39da6b50a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
+metafile = true
+
+[[files]]
+file = "mods/some-assembly-required.pw.toml"
+hash = "3ee552df830edc21983af39740f267599437cd98a4e37b071413a598716861a8"
+metafile = true
+
+[[files]]
+file = "mods/stone-baked-pizza-delight-farmers-delight.pw.toml"
+hash = "2cbf082b7860108f79148c7fec4826f460ee3eb27b50f12c1b5256d3144c796f"
+metafile = true
+
+[[files]]
+file = "mods/tacz-1-21-1.pw.toml"
+hash = "8c1a3b4ed3e14490c8c8e1cfe7f000d25727290cd1dd26ce41b029c396f4e885"
+metafile = true
+
+[[files]]
+file = "mods/tacz-spray-paint.pw.toml"
+hash = "ce06b1234c8774b94ad86b9dea38edd8e3aaaa88838343800d3e2f50f98d5387"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "f083c3cdf6aadc3b033e20ba8ccc929d5e1b86a0be50b05dc638d7f76dab5024"
+metafile = true
+
+[[files]]
+file = "mods/timeless-and-classics-zero.pw.toml"
+hash = "9cfd074b84fea269a5305160012a7ab8ddaae3bae4d8fb97719ee273edc7e1c2"
+metafile = true
+
+[[files]]
+file = "mods/travelers-backpack.pw.toml"
+hash = "6fd4128d147a371ec2beb94bbb99c8afd1513d5877de9037e3d6c771e68f5052"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-mod.pw.toml"
+hash = "4bd5213c2c691d8a082fc9a32fa965e85c10e4304c07ce46167c2121adeb233c"
+metafile = true
+
+[[files]]
+file = "mods/vivecraft.pw.toml"
+hash = "5c0fb3f308367085f0ca45b81959eb1618c7c1d3d6b4739517be8822a0964965"
+metafile = true

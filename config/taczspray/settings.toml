@@ -1,0 +1,28 @@
+#TaCZ Spray Paint: the server owner's switches. Run /reload (or restart) after editing.
+#Series and your own finishes go in the series/ and finishes/ folders next to this file;
+#see examples/ and the server owners' guide.
+[crafting]
+	#Whether players can craft spray cans at a crafting table.
+	#Off: the recipe is gone; cans only come from /taczspray give (or whatever runs it).
+	spray_can = true
+	#Whether players can craft spray can cases (ten finishes at once, one to keep;
+	#eight spray cans and a diamond).
+	spray_case = true
+	#Whether players can craft paint remover.
+	paint_remover = true
+
+[odds]
+	#Five weights for the grades, standard to unique, e.g. [79.92, 15.98, 3.2, 0.64, 0.26]
+	#(the default). A weight may be 0 (that grade never comes out); they need not add up to 100.
+	#Leave it empty, [], for the default. Series without their own "grades" use these too.
+	grades = []
+	#Five weights for how worn a finish comes out: factory new, minimal wear, field-tested,
+	#well-worn, battle-scarred. The default is [3, 24, 33, 24, 16]. [3, 24, 33, 0, 0] never gives the
+	#two most worn. Leave it empty, [], for the default.
+	wear_bands = []
+
+[plain_can]
+	#A series (the name of a file in series/, without .json) that plain spray cans draw
+	#from: crafted ones and those given without a series or a finish. Empty: every finish, except
+	#your own finishes marked "plain_cans": false.
+	series = ""

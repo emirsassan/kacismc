@@ -1,0 +1,13 @@
+name = "Exception TaCZ Enchant Extension"
+filename = "exception_tacz_enchant_extension-1.0.0-1.21.1_neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "991dc134ce9e4d78b04db647e2f60d5f8f24a7ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9258899
+project-id = 1754628
