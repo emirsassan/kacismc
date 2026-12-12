@@ -372,6 +372,11 @@ hash = "8e8560eed896c7427251e5bcf3118f1d80b83b4f980d0179894c9ff1d5bbbc34"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
 file = "mods/buildcraft-community-edition.pw.toml"
 hash = "09c2156e0a4a32ee797a5a4fb1b9aa672d9b7cc60a21b5108781ef9d4322db14"
 metafile = true
@@ -388,7 +393,7 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
@@ -469,6 +474,11 @@ metafile = true
 [[files]]
 file = "mods/pipez.pw.toml"
 hash = "3c4fbbd6d5cfcb5ac1faaf56fc85ae79194f3c0155013afc39e4fed20a3812c1"
+metafile = true
+
+[[files]]
+file = "mods/power-grid.pw.toml"
+hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
 
 [[files]]
