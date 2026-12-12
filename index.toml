@@ -457,6 +457,11 @@ hash = "0bcdccde2cd3418a25c2a7ec21f29b6e26a4db3f4f1fe33ef3ea0c18dbf6a1b8"
 metafile = true
 
 [[files]]
+file = "mods/hypertube.pw.toml"
+hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
+metafile = true
+
+[[files]]
 file = "mods/immersive-farmers-delight.pw.toml"
 hash = "5af371c97b873899cffccb9148ca08bec68f1852c37e94fadda353806f98decd"
 metafile = true
