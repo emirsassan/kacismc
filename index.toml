@@ -417,6 +417,11 @@ hash = "4bf529c0b36ea0e8e01dc12e80f69a703948d28f7587460526ff0a1330f9e891"
 metafile = true
 
 [[files]]
+file = "mods/enderscape.pw.toml"
+hash = "dee101b4695257c023df362ae0e99f9ed7ca0f43bf943016f398e301b1678be4"
+metafile = true
+
+[[files]]
 file = "mods/exception-api-extension.pw.toml"
 hash = "0136f4a3d37fd0c6cf87e1e67e1284d4ee08773efb18fba71bade4179bd8d77d"
 metafile = true
@@ -552,6 +557,11 @@ hash = "6fd4128d147a371ec2beb94bbb99c8afd1513d5877de9037e3d6c771e68f5052"
 metafile = true
 
 [[files]]
+file = "mods/trimmed.pw.toml"
+hash = "28db7535fae8c33b5547fefefdd88ead89c7edd7c1f330a5f370dca76e6706c9"
+metafile = true
+
+[[files]]
 file = "mods/veinminer-mod.pw.toml"
 hash = "4bd5213c2c691d8a082fc9a32fa965e85c10e4304c07ce46167c2121adeb233c"
 metafile = true
@@ -559,4 +569,9 @@ metafile = true
 [[files]]
 file = "mods/vivecraft.pw.toml"
 hash = "5c0fb3f308367085f0ca45b81959eb1618c7c1d3d6b4739517be8822a0964965"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
