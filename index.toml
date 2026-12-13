@@ -412,6 +412,11 @@ hash = "858b90ff3cf78e80725b89f2eeb852843cc38911f5e5eb135268939fcb1ba04a"
 metafile = true
 
 [[files]]
+file = "mods/create-smart-bounds.pw.toml"
+hash = "d9d87f6d9e68f2169f1b82c0681828277c43816dbdc73d149ea51c8499e9411a"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "e66c8649557c5df5d660e64b635576f8aa836c05b14e915b8f4ae119c704d7bf"
 metafile = true
@@ -432,6 +437,11 @@ hash = "4bf529c0b36ea0e8e01dc12e80f69a703948d28f7587460526ff0a1330f9e891"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
 file = "mods/exception-api-extension.pw.toml"
 hash = "0136f4a3d37fd0c6cf87e1e67e1284d4ee08773efb18fba71bade4179bd8d77d"
 metafile = true
@@ -449,6 +459,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-sandwiches.pw.toml"
 hash = "11431baa8a1c9fb911e9d9b33a8d2daa041eade02e1101f8cd103c44a93229c8"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
