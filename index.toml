@@ -499,6 +499,11 @@ hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "3cddf2b69c7e1c1eaa5b4d46c791cb994a43a42eea46a0805c84aa47bbcf4e55"
+metafile = true
+
+[[files]]
 file = "mods/kotlinlangforge.pw.toml"
 hash = "8578c03f3cb1d37a7fa604f96b7e0dda7807cb95d2652e352e46789a5e6f6eb3"
 metafile = true
@@ -584,8 +589,13 @@ hash = "28db7535fae8c33b5547fefefdd88ead89c7edd7c1f330a5f370dca76e6706c9"
 metafile = true
 
 [[files]]
-file = "mods/veinminer-mod.pw.toml"
-hash = "4bd5213c2c691d8a082fc9a32fa965e85c10e4304c07ce46167c2121adeb233c"
+file = "mods/veinminer-client.pw.toml"
+hash = "1e5b0b3b4bd531b6528d71c3f15a51591ca79589d22d08567aec31cfa813e64e"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
 metafile = true
 
 [[files]]
