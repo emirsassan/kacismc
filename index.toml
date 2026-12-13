@@ -349,14 +349,6 @@ file = "config/travelersbackpack-server.toml"
 hash = "2806b0e9d3788e9a07115517a957ad0d06ba238b24118c422c99b2857b9e9b99"
 
 [[files]]
-file = "config/vivecraft-client-config.json"
-hash = "2a769907f68ab42020433addcf8f8f2486e4355f6e44a6a2007deab41584984f"
-
-[[files]]
-file = "config/vivecraft-server-config.toml"
-hash = "9a1ef8fbf0f42b704ede391db5a998294d1f51370a6eac9ae3aa0e6351775898"
-
-[[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "ace3ea37a1f0ad1b2612296234a5187723ec0b9910331f5968e4232882901293"
 metafile = true
@@ -589,11 +581,6 @@ metafile = true
 [[files]]
 file = "mods/veinminer-mod.pw.toml"
 hash = "4bd5213c2c691d8a082fc9a32fa965e85c10e4304c07ce46167c2121adeb233c"
-metafile = true
-
-[[files]]
-file = "mods/vivecraft.pw.toml"
-hash = "5c0fb3f308367085f0ca45b81959eb1618c7c1d3d6b4739517be8822a0964965"
 metafile = true
 
 [[files]]
