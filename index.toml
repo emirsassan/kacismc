@@ -377,6 +377,16 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "90a8942ba6c0c633476be069ff1312d4858c75ec9d418ea833fa488e98b26175"
+metafile = true
+
+[[files]]
+file = "mods/betternether-neoforge.pw.toml"
+hash = "9d5dfd3316a833596461f9cb96d8e77dd36e65a90083bf6a4e765eec8438d9de"
+metafile = true
+
+[[files]]
 file = "mods/buildcraft-community-edition.pw.toml"
 hash = "09c2156e0a4a32ee797a5a4fb1b9aa672d9b7cc60a21b5108781ef9d4322db14"
 metafile = true
@@ -569,6 +579,16 @@ metafile = true
 [[files]]
 file = "mods/vivecraft.pw.toml"
 hash = "5c0fb3f308367085f0ca45b81959eb1618c7c1d3d6b4739517be8822a0964965"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "d3263fcf839363329b21a1b8241356b4d39aaf2bf5ef287ebb1879b5c21f6891"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "98bb64a128df01ee47e8814acba00c72c298b3f69bb543de90e915b111c2b4ac"
 metafile = true
 
 [[files]]
