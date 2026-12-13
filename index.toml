@@ -382,6 +382,11 @@ hash = "90a8942ba6c0c633476be069ff1312d4858c75ec9d418ea833fa488e98b26175"
 metafile = true
 
 [[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "3aed389655bcea2cb145cab80316fe04b007af80bcbd5e0478ac2d23236ad611"
+metafile = true
+
+[[files]]
 file = "mods/betternether-neoforge.pw.toml"
 hash = "9d5dfd3316a833596461f9cb96d8e77dd36e65a90083bf6a4e765eec8438d9de"
 metafile = true
@@ -424,11 +429,6 @@ metafile = true
 [[files]]
 file = "mods/display-delight.pw.toml"
 hash = "4bf529c0b36ea0e8e01dc12e80f69a703948d28f7587460526ff0a1330f9e891"
-metafile = true
-
-[[files]]
-file = "mods/enderscape.pw.toml"
-hash = "dee101b4695257c023df362ae0e99f9ed7ca0f43bf943016f398e301b1678be4"
 metafile = true
 
 [[files]]
